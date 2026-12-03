@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>使用指南 · 坐直了</title>
+<link rel="icon" type="image/png" href="img/logo.png">
+<link rel="apple-touch-icon" href="img/logo.png">
+<meta name="description" content="坐直了使用指南：下载安装、主界面认识、必做设置、日常使用、坐姿监测、专业版激活、托盘操作与常见问题排查。">
+<style>
+  :root{
+    --ink:#1d1d1f; --sub:#6e6e73; --grey:#86868b; --line:#e8e8ed;
+    --bg:#ffffff; --bg2:#fbfbfd; --card:#f5f5f7;
+    --green:#0a8f5b; --green-d:#0a7a4e; --green-l:#e8f7f0;
+    --blue:#0071e3;
+    --radius:18px; --radius-sm:14px;
+    --shadow:0 10px 40px rgba(0,0,0,.08);
+    --font:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue","PingFang SC","Microsoft YaHei",sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--font);color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;line-height:1.75;font-size:16px}
+  .wrap{max-width:760px;margin:0 auto;padding:0 24px}
+  a{color:var(--blue);text-decoration:none}
+  a:hover{text-decoration:underline}
+
+  .nav{position:sticky;top:0;z-index:50;backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);background:rgba(255,255,255,.72);border-bottom:1px solid var(--line)}
+  .nav-in{max-width:860px;margin:0 auto;height:56px;display:flex;align-items:center;gap:10px;padding:0 24px}
+  .nav img{width:26px;height:26px;border-radius:7px}
+  .nav .brand{font-weight:700;font-size:16px}
+  .nav .spacer{flex:1}
+  .nav a.back{color:var(--green);font-size:14px;font-weight:600}
+
+  header{padding:64px 0 40px;background:linear-gradient(180deg,var(--green-l) 0%,var(--bg) 100%)}
+  header .eyebrow{font-size:13px;font-weight:600;letter-spacing:.16em;color:var(--green);text-transform:uppercase;margin-bottom:12px}
+  h1{font-size:clamp(34px,5vw,52px);line-height:1.1;font-weight:800;letter-spacing:-.02em}
+  header .meta{margin-top:14px;font-size:14px;color:var(--sub)}
+  header .lead{margin-top:10px;font-size:17px;color:var(--sub)}
+
+  h2{font-size:26px;font-weight:800;letter-spacing:-.01em;margin:56px 0 18px;padding-top:8px;scroll-margin-top:76px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 10px}
+  h2 .n{color:var(--green);font-size:15px;font-weight:700;letter-spacing:.12em;display:block;margin-bottom:6px}
+  p{margin:12px 0}
+  ul,ol{margin:12px 0 12px 24px}
+  li{margin:7px 0}
+  b{color:var(--ink)}
+  .kbd{display:inline-block;background:var(--card);border:1px solid var(--line);border-bottom-width:2.5px;border-radius:7px;padding:1px 9px;font-size:14px;font-family:ui-monospace,Menlo,Consolas,monospace;margin:0 2px}
+  .note{background:var(--green-l);border:1px solid #cfe7da;border-radius:var(--radius-sm);padding:16px 20px;margin:20px 0;font-size:15px}
+  .warn{background:#fff7e8;border:1px solid #f2dfb6;border-radius:var(--radius-sm);padding:16px 20px;margin:20px 0;font-size:15px}
+  img.shot{max-width:100%;border-radius:12px;box-shadow:var(--shadow);display:block;margin:22px auto;border:1px solid var(--line)}
+  .figcap{text-align:center;font-size:13px;color:var(--grey);margin-top:10px}
+
+  table{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px}
+  th{background:var(--card);text-align:left;font-weight:700}
+  th,td{border:1px solid var(--line);padding:10px 14px;vertical-align:top}
+  tr:nth-child(even) td{background:#fafafa}
+
+  footer{background:var(--bg2);border-top:1px solid var(--line);padding:40px 0;text-align:center;margin-top:70px}
+  footer .fslogan{font-size:14px;color:var(--sub)}
+  footer .fmeta{font-size:12.5px;color:var(--grey);margin-top:8px}
+
+  @media(max-width:760px){
+    h2{margin-top:44px}
+    .kbd{padding:1px 7px;font-size:13px}
+    table{font-size:14px}
+    th,td{padding:8px 10px}
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-in">
+    <img src="img/logo.png" alt="坐直了">
+    <span class="brand">坐直了 · 使用指南</span>
+    <span class="spacer"></span>
+    <a class="back" href="index.html">← 返回官网</a>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <div class="eyebrow">从下载到上手 · 10 分钟搞定</div>
+    <h1>坐直了 · 使用指南</h1>
+    <p class="lead">桌面健康助手完整教程——安装、设置、日常使用、坐姿监测与激活，一页讲完。</p>
+    <p class="meta">作者 纪东东 · 更新于 2026-12-03</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <h2 id="s1"><span class="n">01</span>下载与解压</h2>
+  <ul>
+    <li><b>官网下载（推荐）</b>：<a href="index.html">jisl1024.github.io/zuozhile</a>（点击直达）</li>
+    <li>下载得到 <b>zuozhile-1.0.0-windows-x64.zip</b>（约 68 MB），右键「全部解压」到任意文件夹</li>
+    <li>解压后双击 <b>zuozhile-1.0.0-windows-x64.exe</b> 即运行，<b>无需安装</b></li>
+    <li>压缩包根目录有一份「使用前请先看.txt」，遇到问题先看它</li>
+  </ul>
+
+  <h2 id="s2"><span class="n">02</span>第一次运行：认识主界面</h2>
+  <p>双击 exe 后，程序常驻系统托盘，主窗口标题为「坐直了 · 桌面健康助手」。主界面你会看到这些区域：</p>
+  <ul>
+    <li><b>状态区</b>：「● 健康守护中，正在计时」表示正常工作；「○ 你离开工位了」表示键鼠久未动已自动暂停</li>
+    <li><b>⚙️ 设置</b>：所有可调选项都在这里（第 3 节详解）</li>
+    <li><b>⏰ 提醒明细</b>：今天每次提醒是「✅ 已完成」还是「⏭ 未完成」</li>
+    <li><b>一周统计</b>：最近 7 天完成率柱状图，坚持的成果看得见</li>
+  </ul>
+  <img class="shot" src="img/shot-main.png" alt="坐直了主界面">
+  <p class="figcap">主界面：状态区、设置入口、提醒明细与一周统计</p>
+
+  <h2 id="s3"><span class="n">03</span>必做的几项设置（⚙️ 设置面板）</h2>
+  <p>点主界面「⚙️ 设置」，按你的习惯调这几项，然后点「保存」：</p>
+  <table>
+    <tr><th>设置项</th><th>说明</th><th>建议</th></tr>
+    <tr><td>休息间隔（分钟）</td><td>多久弹一次全屏提醒</td><td>默认 50 分钟，可改 30/60</td></tr>
+    <tr><td>休息提醒模式</td><td>手动确认 = 点按钮完成；起身识别 = 摄像头认到你真站起来才记账（专业版）</td><td>先用手动确认，升级后换起身识别</td></tr>
+    <tr><td>离开工位判定（分钟）</td><td>键鼠多久没动判定你离开了，自动暂停计时</td><td>默认即可，开会频繁的调小</td></tr>
+    <tr><td>开机自启动</td><td>开机自动常驻托盘</td><td>建议勾上，忘了开等于没装</td></tr>
+  </table>
+
+  <h2 id="s4"><span class="n">04</span>日常使用：到点了会发生什么</h2>
+  <h3>1. 提醒前 10 秒</h3>
+  <p>右下角先冒一个小气泡预告——「准备存个档」，来得及把手头的事收个尾。</p>
+  <h3>2. 全屏提醒弹出</h3>
+  <p>操作方式（记住这三个键就够了）：</p>
+  <ul>
+    <li><span class="kbd">空格</span> / <span class="kbd">回车</span>：完成休息，回去继续干活</li>
+    <li><span class="kbd">Esc</span>：跳过这次（会记「⏭ 未完成」）</li>
+    <li>鼠标点「✅ 我已完成休息」按钮：同空格</li>
+  </ul>
+  <img class="shot" src="img/shot-remind.png" alt="全屏提醒页">
+  <p class="figcap">全屏提醒：空格 / 回车即完成</p>
+  <p><b>「起身识别」模式（专业版）</b>下不用按键——摄像头看到你真的站起来活动了，自动记账；按钮文字会变成「✅ 我已完成休息 (可手动)」，延时未到前点它是不算的，防糊弄。</p>
+
+  <h2 id="s5"><span class="n">05</span>坐姿监测（专业版功能）</h2>
+  <p>在 ⚙️ 设置里勾「启用坐姿检测」即开启。摄像头每隔 18 秒抽一帧，识别驼背、头前倾、高低肩：</p>
+  <ul>
+    <li>坐姿不对 → 屏幕角落弹气泡点名，同时主界面记一笔违规</li>
+    <li><b>坐姿检测灵敏度</b>：宽松 = 不太敏感；适中 = 推荐；灵敏 = 一低头就提醒</li>
+    <li>不想用了随时取消勾选，纯提醒模式完全不碰摄像头</li>
+  </ul>
+  <img class="shot" src="img/shot-slouch.png" alt="坐姿气泡提醒">
+  <p class="figcap">坐姿不对时，屏幕角落弹出气泡点名</p>
+
+  <h2 id="s6"><span class="n">06</span>升级专业版（¥15.9 一次买断）</h2>
+  <p>免费版就是完整的提醒+统计功能，永久免费。专业版加坐姿监测和起身识别。升级四步：</p>
+  <ol>
+    <li>主界面点「✨ 升级专业版」打开激活窗口</li>
+    <li>点「复制机器码」，发给作者（微信 / 邮箱 <a href="mailto:jisl1024@qq.com">jisl1024@qq.com</a>）</li>
+    <li>扫码付款 ¥15.9（微信 / 支付宝，收款码见<a href="index.html#activate">官网激活区</a>）</li>
+    <li>把作者发回的 ZZL- 开头激活码整段粘贴到输入框，点「激活」</li>
+  </ol>
+  <div class="note"><b>一机一码</b>：激活码与本机绑定。换电脑后机器码会变——重新发新机器码给作者换个码即可，<b>不用重新购买</b>。</div>
+
+  <h2 id="s7"><span class="n">07</span>托盘与退出（重要）</h2>
+  <p>程序常驻托盘，这些操作要分清：</p>
+  <ul>
+    <li><b>托盘右键 → 退出</b>：真正关闭程序</li>
+    <li><b>托盘右键 → 暂停提醒</b>：临时停用（看电影/演示时用），再点一次恢复</li>
+    <li><b>托盘双击 / 左键</b>：显示主窗口</li>
+  </ul>
+  <div class="warn">点窗口右上角 <b>✕</b> 是<b>收进托盘</b>，不是退出——软件还在后台正常工作。</div>
+
+  <h2 id="s8"><span class="n">08</span>常见问题排查</h2>
+  <table>
+    <tr><th>现象</th><th>原因与解决</th></tr>
+    <tr><td>到时间了没提醒</td><td>① 托盘「暂停提醒」被勾上；② 键鼠长时间没动被判离岗（状态栏会写「你离开工位了」），动一下鼠标恢复</td></tr>
+    <tr><td>点 ✕ 后软件"消失"</td><td>没消失，收进托盘了。托盘右键「退出」才是关闭；托盘找不到就点任务栏右下角 <span class="kbd">^</span> 展开隐藏图标</td></tr>
+    <tr><td>摄像头功能不工作</td><td>① Windows 设置 → 隐私 → 相机，允许桌面应用访问；② 检查安装路径是否含中文，含中文换个纯英文路径</td></tr>
+    <tr><td>换电脑后激活码无效</td><td>正常（一机一码）。复制新电脑的机器码发作者，免费换新码</td></tr>
+    <tr><td>激活码粘贴报「无效」</td><td>确认整段复制没截断（激活码很长）；注意大小写；确认这台机器的机器码和发给作者的是同一台</td></tr>
+  </table>
+
+  <h2 id="s9"><span class="n">09</span>联系作者</h2>
+  <p>机器码、激活码、购买与售后都可以发邮件：<a href="mailto:jisl1024@qq.com">jisl1024@qq.com</a>；也可以到<a href="index.html#contact">官网联系区</a>扫码加微信，发机器码换激活码更快。</p>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fslogan">坐直了 · 到点起来走走</div>
+    <div class="fmeta"><a href="index.html">← 返回官网</a>　·　作者 纪东东</div>
+  </div>
+</footer>
+
+</body>
+</html>
